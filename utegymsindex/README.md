@@ -4,7 +4,7 @@
 
 One row per municipality: outdoor gyms (utegym) and lit exercise tracks (elljusspår), population, and the rate per 10,000 residents, with rank.
 
-- **Live page** (charts, ranking, method, in Swedish): https://amblecoach.com/sv/data/utegymsindex/
+- **Made by:** [Amble](https://amble.coach), an AI fitness coach
 - **File:** `utegymsindex-2026.csv` (290 rows, UTF-8 with BOM, comma separated)
 - **Data date:** counts as of 2026-11-26 (OpenStreetMap extract 2026-11-13; municipal and web counts re-checked through 25 November 2026).
 
@@ -27,7 +27,7 @@ One row per municipality: outdoor gyms (utegym) and lit exercise tracks (elljuss
 | `lit_tracks` | Lit exercise tracks (elljusspår) in OpenStreetMap |
 | `lit_tracks_per_10000` | lit_tracks / population x 10,000 |
 | `sources` | Pages used for the count, separated by spaces |
-| `amble_page` | The municipality's page on amblecoach.com (only for municipalities with at least 3 places) |
+| `amble_page` | Old page on our previous site, no longer online |
 
 ## Source and how it was checked
 
@@ -37,6 +37,6 @@ One row per municipality: outdoor gyms (utegym) and lit exercise tracks (elljuss
 
 ## Licence
 
-[Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/), full text in [LICENSE](LICENSE). Credit: "Utegymsindex by Amble (amblecoach.com), contains information from OpenStreetMap contributors (ODbL) and SCB." Derived databases must stay under ODbL.
+[Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/), full text in [LICENSE](LICENSE). Credit: "Utegymsindex by Amble (amble.coach), contains information from OpenStreetMap contributors (ODbL) and SCB." Derived databases must stay under ODbL.
 
 Cite: https://doi.org/10.5281/zenodo.24463909 (the archived Zenodo version is the 23 November 2026 edition; some municipal counts have since been corrected here).

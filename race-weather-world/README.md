@@ -2,7 +2,7 @@
 
 What the weather has been on race day, for 447 races outside Sweden: temperature at the start and finish, heat stress (WBGT), rain, wind and cold, summarised over the 20 years 2006-2025.
 
-- **Live page** (hub, ranking and one page per race): https://amblecoach.com/data/race-weather/
+- **Made by:** [Amble](https://amble.coach), an AI fitness coach
 - **File:** `race-weather-world.csv` (447 rows, UTF-8 with BOM)
 - **Refreshed:** 2026-11-26 (weather generated 2026-11-24).
 
@@ -16,7 +16,7 @@ For each race: the race's calendar date plus and minus 3 days in each year 2006-
 
 | Column | Meaning |
 |---|---|
-| `race_id, race, country, place, region` | Race id (same as on amblecoach.com), name, ISO country, start town, region code |
+| `race_id, race, country, place, region` | Race id, name, ISO country, start town, region code |
 | `lat, lon` | Coordinates of the start town |
 | `race_date_used` | The race date the window is centred on |
 | `start_hour_local` | Local start hour |
@@ -31,7 +31,7 @@ For each race: the race's calendar date plus and minus 3 days in each year 2006-
 | `rain_*` | Share of days with 1 mm or more, 1 mm or more before midday, and 10 mm or more |
 | `wind_*` | Wind at mid-race: median, 90th percentile, share of days at 8 m/s or more |
 | `source, grid` | Data source and grid size |
-| `amble_page` | The race's weather page on amblecoach.com |
+| `amble_page` | Old page on our previous site, no longer online |
 
 ## Credits (required)
 
@@ -40,4 +40,4 @@ For each race: the race's calendar date plus and minus 3 days in each year 2006-
 
 ## Licence
 
-The summary table is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), on top of the two source credits above. Credit: "Amble race-day weather (amblecoach.com)" with a link to https://amblecoach.com/data/race-weather/.
+The summary table is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), on top of the two source credits above. Credit: "Amble race-day weather (amble.coach)" with a link to https://amble.coach

@@ -2,7 +2,7 @@
 
 Typical temperature and rain around the race date for 162 races in Sweden, from the nearest SMHI weather station.
 
-- **Live pages:** each race page on amblecoach.com (column `amble_page`), for example https://amblecoach.com/events/kvantumloppet-med-trial-7-17km-2026/. Hub for races: https://amblecoach.com/sv/lopp-och-tavlingar/
+- **Made by:** [Amble](https://amble.coach), an AI fitness coach
 - **File:** `race-weather-sweden.csv` (162 rows, UTF-8 with BOM)
 - **Refreshed:** 2026-11-26.
 
@@ -14,14 +14,14 @@ The race date plus and minus 3 days in each of the last 10 years (2016-2025), re
 
 | Column | Meaning |
 |---|---|
-| `race_id, race, city, race_date` | Race id (same as on amblecoach.com), name, start town, race date |
+| `race_id, race, city, race_date` | Race id, name, start town, race date |
 | `temp_station, temp_station_km` | Station used for temperature and its distance from the start |
 | `temp_years, temp_days` | Years and number of days in the sample |
 | `temp_mean_c, temp_low_c, temp_high_c` | Mean, mean daily low and mean daily high, degrees Celsius |
 | `rain_station, rain_station_km, rain_days` | Station and sample for rain |
 | `rain_days_1mm_pct` | Share of days with at least 1 mm of rain |
-| `amble_page` | The race page on amblecoach.com |
+| `amble_page` | Old page on our previous site, no longer online |
 
 ## Source and licence
 
-SMHI Open Data, CC BY 4.0, https://opendata-download-metobs.smhi.se/. SMHI's open data is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This summary is also CC BY 4.0. Credit: "Contains data from SMHI Open Data (CC BY 4.0), summarised by Amble (amblecoach.com)".
+SMHI Open Data, CC BY 4.0, https://opendata-download-metobs.smhi.se/. SMHI's open data is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This summary is also CC BY 4.0. Credit: "Contains data from SMHI Open Data (CC BY 4.0), summarised by Amble (amble.coach)".

@@ -4,7 +4,7 @@
 
 709 races with a fixed date in 2027: running, trail, skiing, cycling, swimming, triathlon, HYROX and obstacle races. Most are in Sweden; the rest are Nordic and international races that Swedes and Amble's readers travel to.
 
-- **Live page** (counts, busiest weekends, races per month and county): https://amblecoach.com/data/race-calendar-2027/ (Swedish: https://amblecoach.com/sv/data/loppkalendern-2027/)
+- **Made by:** [Amble](https://amble.coach), an AI fitness coach
 - **File:** `race-calendar-2027.csv` (709 rows, UTF-8 with BOM, comma separated)
 - **Refreshed:** 2026-11-26. Organiser pages were last read between 2026-11-12 and 2026-11-26.
 
@@ -23,7 +23,7 @@
 | `official_url` | The organiser's own page |
 | `date_checked` | The day the organiser's page was last read |
 | `date_confidence` | `verified` = the date is stated on the organiser's page, `likely` = an announced pattern, not yet confirmed |
-| `amble_page` | The race's page on amblecoach.com |
+| `amble_page` | Old page on our previous site, no longer online |
 
 ## Source and how it was checked
 
@@ -31,6 +31,6 @@ Dates, places and distances are read from each organiser's or federation's own s
 
 ## Licence
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), full text in [LICENSE](LICENSE). Credit: "Amble race calendar (amblecoach.com)" with a link to https://amblecoach.com/data/race-calendar-2027/.
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), full text in [LICENSE](LICENSE). Credit: "Amble race calendar (amble.coach)" with a link to https://amble.coach/races/
 
 Cite: https://doi.org/10.5281/zenodo.24463912 (the DOI is the Zenodo record of the first edition, 266 races; this file grows as races are added).
